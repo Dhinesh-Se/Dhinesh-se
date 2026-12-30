@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:6a11cb,50:2575fc,100:00c6ff&text=Dhinesh%20V&fontAlign=50&fontAlignY=36&fontColor=ffffff&fontSize=46&desc=Software%20Engineer%20at%20EY%20%7C%20Full%20Stack%20Developer&descAlign=50&descAlignY=58" alt="Profile Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:6a11cb,50:2575fc,100:00c6ff&text=Dhinesh%20V&fontAlign=50&fontAlignY=36&fontColor=ffffff&fontSize=46&desc=DevSecOps%20Full%20Stack%20Security%20Engineer%20at%20Ford&descAlign=50&descAlignY=58" alt="Profile Banner" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Dhinesh</h1>
@@ -12,14 +12,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=700&lines=Software+Engineer+%40+EY+(Feb+2026+%E2%80%93+Present);Ex-Full+Stack+Developer+%40+KGiSL;Java+%7C+Spring+Boot+%7C+Angular+%7C+Node.js;Building+clean%2C+reliable+and+performant+applications" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=700&lines=DevSecOps+Full+Stack+Security+Engineer+%40+Ford+(Dec+2026+%E2%80%93+Present);Ex-Senior+Software+Engineer+%40+EY;Java+%7C+Spring+Boot+%7C+Angular+%7C+Node.js;Building+clean%2C+reliable+and+performant+applications" alt="Typing intro" />
 </p>
 
 ---
 
 ## 🚀 About Me
-- 💼 **Currently:** Software Engineer at **EY** (**Feb 2026 – Present**)
-- 🧠 **Previous:** Full Stack Developer at **KGiSL** (**Dec 2022 – Feb 2026**)
+- 💼 **Currently:** DevSecOps Full Stack Security Engineer at **Ford Motor Company** (**Dec 2026 – Present**)
+- 🧠 **Previous:** Senior Software Engineer at **EY** (**Feb 2026 – Dec 2026**)
+- 🧠 **Before that:** Full Stack Developer at **KGiSL** (**Dec 2022 – Feb 2026**)
 - 🛠️ I build robust applications using **Java, Spring Boot, Angular, Node.js, and SQL/NoSQL**
 - 🎯 I care deeply about **clean architecture, API performance, and user-centric UI**
 - 🌱 Actively learning **React**, **system design**, and **cloud-native engineering patterns**
@@ -27,7 +28,7 @@
 ---
 
 ## ✨ Latest Updates
-- ✅ Joined **EY** in **Feb 2026** and currently contributing to enterprise-grade products
+- ✅ Joined **Ford Motor Company** in **Dec 2026** as a DevSecOps Full Stack Security Engineer
 - 🔄 Working on improving **scalability**, **maintainability**, and **release quality**
 - 📈 Upskilling on advanced backend and modern frontend engineering practices
 
@@ -48,7 +49,10 @@
 ---
 
 ## 💼 Experience Snapshot
-### **EY — Software Engineer** _(Feb 2026 – Present)_
+### **Ford Motor Company (Ford Business Solutions) — DevSecOps Full Stack Security Engineer** _(Dec 2026 – Present)_
+- Full-stack security engineering across front end, APIs, data and cloud, with CI/CD automation
+
+### **EY — Senior Software Engineer** _(Feb 2026 – Dec 2026)_
 - Building and maintaining enterprise web modules across backend and frontend layers
 - Collaborating with cross-functional teams to deliver reliable production releases
 - Improving code quality, API behavior, and development workflows
